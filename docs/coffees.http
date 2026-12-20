@@ -1,0 +1,43 @@
+
+@baseUrl = http://localhost:8081
+
+### 1. GET - ดูรายการกาแฟทั้งหมด
+GET {{baseUrl}}/api/coffees
+
+### 2. GET - ดูกาแฟตาม ID
+GET {{baseUrl}}/api/coffees/1
+
+### 3. POST - เพิ่มกาแฟใหม่
+POST {{baseUrl}}/api/coffees
+Content-Type: application/json
+
+{
+  "name": "Cappuccino",
+  "price": 65,
+  "type": "hot",
+  "description": "กาแฟคาปูชิโน่",
+  "available": true
+}
+
+### 4. PATCH - แก้ไขกาแฟบางฟิลด์
+PATCH {{baseUrl}}/api/coffees/1
+Content-Type: application/json
+
+{
+  "price": 55,
+  "available": false
+}
+
+### 5. DELETE - ลบกาแฟ
+DELETE {{baseUrl}}/api/coffees/3
+
+### 6. POST - ทดสอบข้อมูลไม่ครบ ต้องได้ 400
+POST {{baseUrl}}/api/coffees
+Content-Type: application/json
+
+{
+  "name": "Espresso"
+}
+
+### 7. GET - ทดสอบ ID ที่ไม่มี ต้องได้ 404
+GET {{baseUrl}}/api/coffees/9999
