@@ -172,7 +172,7 @@ app.delete('/coffees/:id', (c) => {
 
   coffees.splice(index, 1)
 
-  return c.json({ message: 'Coffee deleted successfully' })
+    return c.body(null, 204)
 })
 
 export type AppType = typeof app
