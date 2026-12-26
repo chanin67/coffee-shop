@@ -4,10 +4,30 @@
   "type": "module",
   "scripts": {
     "start": "node src/app.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "dev": "node src/app.ts"
   },
   "devDependencies": {
-    "@types/node": "^24.19.4",
-    "typescript": "~6.0"
-  }
+    "@types/node": "^24.19.5",
+    "typescript": "~6.0",
+    "vitest": "^4.1.12"
+  },
+  "description": "ชื่อ-นามสกุล: ชนินทร์ บุญชื่น รหัสนักศึกษา: 67311307",
+  "main": "index.js",
+  "dependencies": {
+    "@hono/node-server": "^2.1.12",
+    "hono": "^5.0.3",
+    "undici-types": "^7.24.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chanin67/coffee-shop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chanin67/coffee-shop/issues"
+  },
+  "homepage": "https://github.com/chanin67/coffee-shop#readme"
 }
